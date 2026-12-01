@@ -237,6 +237,9 @@ This repo is a student assignment. Students **fork** it, work in their fork, and
 - Don't commit build output, `node_modules/`, `.wrangler/`, `.dev.vars` or secrets.
 - Don't rewrite published history.
 
+## Rule
+ - Never run git commit or git push. Always propose a plan before editing files, and ask for permission before running shell commands.
+
 ## Useful references
 
 - MCP specification: https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
