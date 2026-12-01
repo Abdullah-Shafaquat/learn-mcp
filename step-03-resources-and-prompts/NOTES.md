@@ -24,5 +24,5 @@ MCP prompts are **user-controlled** templates: the host surfaces them as a slash
 
 ## Client testing observations (Claude vs. ChatGPT)
 
-- **Claude (`claude.png`):** Exposes both the resource picker (`note://{id}`) and the `summarize_notes` prompt (including the optional `tag` input form) in the `+` attachment/connector menu, allowing explicit user selection.
-- **ChatGPT (`chatgpt.png`):** Connects to the custom MCP server and invokes the notes tools (`list_notes`, `get_note`), but its custom MCP UI does not currently expose a resource picker or slash/prompt menu for `note://{id}` or `summarize_notes`.
+- **Claude (`Claude-Response.png`):** Exposes both the resource picker (`note://{id}`) and the `summarize_notes` prompt (including the optional `tag` input form) in the `+` attachment/connector menu, allowing explicit user selection.
+- **ChatGPT (`ChatGPT-Response.png`):** Connects to the custom MCP server and invokes the notes tools (`list_notes`, `get_note`), but its custom MCP UI does not currently expose a resource picker or slash/prompt menu for `note://{id}` or `summarize_notes`.
