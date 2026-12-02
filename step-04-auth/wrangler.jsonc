@@ -1,0 +1,22 @@
+{
+  "name": "learn-mcp-step-04",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-22",
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-04.abdullah-shafaquat.workers.dev"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "844d3962644147f29c7c1e874150b52c"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-04-auth",
+      "database_id": "c12d0263-ec2e-46a7-a8ae-d18a5ad18be0",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
