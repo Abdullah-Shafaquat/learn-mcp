@@ -1,0 +1,5 @@
+BETTER_AUTH_URL=http://localhost:8787
+BETTER_AUTH_SECRET=replace-with-a-long-random-secret
+DATABASE_URL=postgresql://user:password@host.neondatabase.tech/neondb?sslmode=require
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=

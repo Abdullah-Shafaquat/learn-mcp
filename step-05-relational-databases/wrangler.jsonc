@@ -1,0 +1,21 @@
+﻿{
+  "name": "learn-mcp-step-05",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-22",
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-05.abdullah-shafaquat.workers.dev"
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-05-auth",
+      "database_id": "d1cde4e3-9539-465e-b03d-a7bff938c97e",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
+
+
+
