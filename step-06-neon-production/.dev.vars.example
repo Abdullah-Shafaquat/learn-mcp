@@ -1,0 +1,8 @@
+﻿BETTER_AUTH_URL=http://localhost:8787
+BETTER_AUTH_SECRET=replace-with-a-long-random-secret
+DATABASE_URL=postgresql://stockroom_app:password@host-pooler.neon.tech/neondb?sslmode=require
+DATABASE_URL_DIRECT=postgresql://neondb_owner:password@host.neon.tech/neondb?sslmode=require
+APP_DB_USER=stockroom_app
+APP_DB_PASSWORD=replace-with-strong-password
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=

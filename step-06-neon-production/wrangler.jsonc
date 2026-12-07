@@ -1,0 +1,31 @@
+﻿{
+  "name": "learn-mcp-step-06",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-22",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-06.abdullah-shafaquat.workers.dev"
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "7bc7fbd403544d2393b072ef2268d215"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-06-auth",
+      "database_id": "8cdb085c-4e05-41fc-a6ec-6c712cf81e8d",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
+
+
+
+
+
+
